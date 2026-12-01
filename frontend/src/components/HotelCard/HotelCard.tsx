@@ -2,12 +2,7 @@
 import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../../../store";
-
-import {
-  addFavourite,
-  removeFavourite,
-} from "../../redux/FavourateSlice";
-
+import {addFavourite,removeFavourite,} from "../../redux/FavourateSlice";
 import styles from "../HotelCard/HotelCard.module.css";
 
 type HotelCardProps = {
@@ -23,13 +18,7 @@ type HotelCardProps = {
 
 const FALLBACK_IMAGE = "/assets/fallback-hotel.jpg";
 
-const HotelCard = ({
-  hotelId,
-  imgSrc,
-  imgAlt,
-  hotel_name,
-  buttonText,
-  Province,
+const HotelCard = ({hotelId,imgSrc,imgAlt,hotel_name,buttonText,Province,
   onClick,
   showGuestActions = false,
 }: HotelCardProps) => {

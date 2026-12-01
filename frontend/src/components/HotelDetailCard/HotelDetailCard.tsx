@@ -3,12 +3,10 @@ import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../../../store";
-
 import { fetchHotels } from "../../redux/HotelSlice";
 import { fetchRooms, type Room } from "../../redux/RoomSlice";
 import { getAllImages } from "../../redux/ImageSlice";
 import {fetchReviews,createReview,} from "../../redux/ReviewSlice";
-
 import { BookingModal } from "../page/BookingModal";
 import styles from "./HotelDetailCard.module.css";
 
