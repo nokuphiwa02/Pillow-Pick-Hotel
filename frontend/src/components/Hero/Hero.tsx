@@ -28,9 +28,6 @@ const Hero: React.FC = () => {
           and find the perfect place to relax on your next journey.
         </p>
 
-        <a href="/hotels" className={styles.heroButton}>
-          Explore Hotels <span aria-hidden="true">→</span>
-        </a>
 
         <div className={styles.heroNote}>
           <span className={styles.goldLine}></span>
